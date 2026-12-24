@@ -136,7 +136,7 @@ export function AuthForm({ mode, nextPath }: { mode: AuthMode; nextPath: string 
             {isSignUp ? 'New account' : 'Welcome back'}
           </p>
           <h1 className="mt-2 text-3xl font-semibold tracking-tight text-balance">
-            {isSignUp ? 'Create your account' : 'Sign in to Tempo'}
+            {isSignUp ? 'Create your account' : 'Sign in to Bookify'}
           </h1>
           <p className="mt-2 text-sm leading-relaxed text-pretty text-muted-foreground">
             {isSignUp
@@ -239,7 +239,7 @@ export function AuthForm({ mode, nextPath }: { mode: AuthMode; nextPath: string 
               </Button>
 
               <p className="text-center text-sm text-muted-foreground">
-                {isSignUp ? 'Already have an account?' : 'New to Tempo?'}{' '}
+                {isSignUp ? 'Already have an account?' : 'New to Bookify?'}{' '}
                 <Link
                   href={switchHref}
                   className="font-medium text-primary underline-offset-4 hover:underline"

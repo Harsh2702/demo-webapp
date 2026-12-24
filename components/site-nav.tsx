@@ -92,7 +92,7 @@ export function SiteNav({
             <span className="grid size-8 place-items-center rounded-lg bg-primary text-primary-foreground">
               <CalendarClock className="size-4.5" aria-hidden />
             </span>
-            <span className="text-[1.05rem] font-semibold tracking-tight">Tempo</span>
+            <span className="text-[1.05rem] font-semibold tracking-tight">Bookify</span>
           </Link>
 
           <nav aria-label="Main" className="hidden items-center gap-1 md:flex">

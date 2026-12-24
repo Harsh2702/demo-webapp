@@ -5,7 +5,7 @@ import { sanitizeNextPath } from '@/lib/navigation'
 
 export const metadata: Metadata = {
   title: 'Create account',
-  description: 'Create your Tempo account to start booking appointments.',
+  description: 'Create your Bookify account to start booking appointments.',
 }
 
 export default async function SignupPage({

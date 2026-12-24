@@ -10,8 +10,8 @@ const geistMono = Geist_Mono({ variable: '--font-geist-mono', subsets: ['latin']
 
 export const metadata: Metadata = {
   title: {
-    default: 'Tempo — Book your next appointment',
-    template: '%s · Tempo',
+    default: 'Bookify — Book your next appointment',
+    template: '%s · Bookify',
   },
   description:
     'Browse open time slots, reserve the one that suits you, and manage your bookings in seconds.',
